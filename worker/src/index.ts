@@ -21,6 +21,7 @@ app.get('/health', (c) => {
   return c.json({
     status: 'OK',
     timestamp: new Date().toISOString(),
+    uptime: Math.floor(Date.now() / 1000),
   });
 });
 
@@ -106,6 +107,7 @@ app.notFound((c) => {
     {
       error: 'Not Found',
       message: `The requested URL ${url.pathname} was not found on this server.`,
+      path: url.pathname,
       method: c.req.method,
       timestamp: new Date().toISOString(),
     },
