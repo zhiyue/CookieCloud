@@ -1,0 +1,22 @@
+{
+  "name": "cookiecloud-worker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "hono": "^4.7.0",
+    "crypto-js": "^4.2.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250313.0",
+    "@cloudflare/vitest-pool-workers": "^0.8.0",
+    "@types/crypto-js": "^4.2.2",
+    "vitest": "^3.1.0",
+    "wrangler": "^4.0.0",
+    "typescript": "^5.8.0"
+  }
+}
